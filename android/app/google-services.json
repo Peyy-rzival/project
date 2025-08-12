@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "451657054127",
+    "project_id": "proyek-tes-de2a5",
+    "storage_bucket": "proyek-tes-de2a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451657054127:android:1afedb96e4642e7c06e15a",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy3esXq1wWNspznaX-Lv_mFrfkllQse-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
