@@ -97,7 +97,7 @@ class _HomePageState extends State<HomePage> {
               icon: const Icon(Icons.home, color: Colors.white),
               onPressed: () {},
             ),
-            IconButton(
+            IconButton( // Tombol Chat
               icon: const Icon(Icons.send, color: Colors.white),
               onPressed: () {},
             ),

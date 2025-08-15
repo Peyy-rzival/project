@@ -1,6 +1,7 @@
 import 'package:device_preview/device_preview.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:project/komunitas.dart';
 import 'package:project/login_page.dart';
 import 'home_page.dart';
 
@@ -21,10 +22,11 @@ class MyApp extends StatelessWidget {
       darkTheme: ThemeData.dark(),
       debugShowCheckedModeBanner: false,
       title: 'CampusTalk',
-      initialRoute: '/',
+      initialRoute: '/komunitas',
       routes: {
         '/': (context) => const LoginPage(),
         '/home': (context) => const HomePage(),
+        '/komunitas': (context) => const KomunitasPage(),
       },
     );
   }
