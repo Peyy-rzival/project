@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'chat_page.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -25,17 +24,6 @@ class _HomePageState extends State<HomePage> {
             // aksi menu samping
           },
         ),
-        actions: [
-          IconButton(
-            icon: const Icon(Icons.mail, color: Colors.white),
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => const ChatPage()),
-              );
-            },
-          ),
-        ],
         elevation: 0,
       ),
 
@@ -86,31 +74,6 @@ class _HomePageState extends State<HomePage> {
             ],
           );
         },
-      ),
-
-      bottomNavigationBar: BottomAppBar(
-        color: primaryColor,
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceAround,
-          children: [
-            IconButton(
-              icon: const Icon(Icons.home, color: Colors.white),
-              onPressed: () {},
-            ),
-            IconButton( // Tombol Chat
-              icon: const Icon(Icons.send, color: Colors.white),
-              onPressed: () {},
-            ),
-            IconButton(
-              icon: const Icon(Icons.image, color: Colors.white),
-              onPressed: () {},
-            ),
-            IconButton(
-              icon: const Icon(Icons.person, color: Colors.white),
-              onPressed: () {},
-            ),
-          ],
-        ),
       ),
     );
   }

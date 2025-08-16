@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:share_plus/share_plus.dart';
-import 'chat_page.dart';
 
 class KomunitasPage extends StatefulWidget {
   const KomunitasPage({super.key});
@@ -27,19 +26,7 @@ class _KomunitasPageState extends State<KomunitasPage> {
           icon: const Icon(Icons.menu, color: Colors.white),
           onPressed: () {},
         ),
-        title: const Text('Komunitas', style: TextStyle(color: Colors.white)),
-        centerTitle: true,
-        actions: [
-          IconButton(
-            icon: const Icon(Icons.mail, color: Colors.white),
-            onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => const ChatPage()),
-              );
-            },
-          ),
-        ],
+
         elevation: 0,
       ),
 
@@ -93,36 +80,6 @@ class _KomunitasPageState extends State<KomunitasPage> {
           ),
         ],
       ),
-
-      bottomNavigationBar: BottomAppBar(
-        color: primaryColor,
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceAround,
-          children: [
-            IconButton(
-              icon: const Icon(Icons.home, color: Colors.white),
-              onPressed: () {},
-            ),
-            IconButton(
-              icon: const Icon(Icons.send, color: Colors.white),
-              onPressed: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(builder: (context) => const ChatPage()),
-                );
-              },
-            ),
-            IconButton(
-              icon: const Icon(Icons.people, color: Colors.white),
-              onPressed: () {},
-            ),
-            IconButton(
-              icon: const Icon(Icons.person, color: Colors.white),
-              onPressed: () {},
-            ),
-          ],
-        ),
-      ),
     );
   }
 
@@ -142,7 +99,6 @@ class _KomunitasPageState extends State<KomunitasPage> {
       "Berbagi ide bisnis dan pengembangan usaha",
       "Komunitas untuk musisi dan pecinta musik",
     ];
-
     return GestureDetector(
       onTap: () {
         Navigator.push(
